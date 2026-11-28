@@ -11,9 +11,9 @@ publish.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
-# The device library (ssgg), pinned to a commit of the fork that adds the mouse features Tune needs, until they are in
-# an upstream release. Only `adapter.rs` uses it.
-steelseries-gg-linux = { git = "https://github.com/krispgece/steelseriesgg-rs", rev = "85f213ea411813c48ef789be1ad3338f190b339b" }
+# The device library (ssgg), from the upstream release that carries the mouse features Tune needs (Rival 3 Gen 2).
+# Only `adapter.rs` uses it.
+steelseries-gg-linux = { git = "https://github.com/Ven0m0/steelseriesgg-rs", tag = "v0.1.24" }
 
 [target.'cfg(unix)'.dependencies]
 rustix = { version = "1.1.6", features = ["fs", "time"] }
