@@ -48,9 +48,9 @@ below.
 Requirements:
 
 - Rust (the version in `Cargo.toml`) and Node.js 18 or newer with npm.
-- Network access on the first build: Cargo fetches the ssgg library from
-  [a fork](https://github.com/krispgece/steelseriesgg-rs) at a fixed commit, which adds the mouse features Tune needs
-  until they are in an upstream release.
+- Network access on the first build: Cargo fetches the ssgg library from the
+  [upstream repository](https://github.com/Ven0m0/steelseriesgg-rs) at a release tag (currently v0.1.24), which
+  carries the mouse features Tune needs.
 - On Debian or Ubuntu: `sudo apt install build-essential pkg-config libwebkit2gtk-4.1-dev`. Building the install
   packages also needs `libayatana-appindicator3-dev`.
 - To run: the tray icon needs `libayatana-appindicator3-1` (Ubuntu's desktop has it; otherwise

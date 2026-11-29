@@ -10,8 +10,8 @@ Rival 3 Gen 2 the app sends DPI stages, polling rate and lighting. Installing or
 (the system's password window) is still a stub; the app shows the terminal commands instead.
 
 - Stack: Tauri 2 + React/TypeScript (Vite). The Rust side calls the library in-process through one adapter module.
-- The library comes from the fork `krispgece/steelseriesgg-rs`, pinned to a commit in `crates/tune-core/Cargo.toml`,
-  until its mouse changes are in an upstream release. To try a local ssgg change, add a temporary `[patch]` for that
+- The library comes from the upstream `Ven0m0/steelseriesgg-rs`, pinned to a release tag in `crates/tune-core/Cargo.toml`
+  (currently v0.1.24, which carries the mouse features). To try a local ssgg change, add a temporary `[patch]` for that
   git URL pointing at a local checkout; never commit the patch, nor `Cargo.lock` while it is on.
 - Build an ssgg checkout itself with `RUSTFLAGS=-Ctarget-cpu=x86-64` (for example
   `RUSTFLAGS=-Ctarget-cpu=x86-64 cargo build --release --locked`). Its `.cargo/config.toml` targets x86-64-v3, which
