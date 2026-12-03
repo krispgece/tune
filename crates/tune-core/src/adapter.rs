@@ -383,7 +383,7 @@ fn mouse_caps(model: &MouseModel) -> MouseCaps {
         dpi_min: dpi.min.into(),
         dpi_max: dpi.max.into(),
         dpi_step: dpi.step.into(),
-        max_stages: if dpi.multi_stage {
+        max_stages: if dpi.can_set_dpi_stages {
             MouseDpiStagesCommand::MAX_STAGES
         } else {
             1

@@ -9017,7 +9017,7 @@ DEALINGS IN THE SOFTWARE.
 
 ====================================================================================================
 
-steelseries-gg-linux 0.1.24 (git https://github.com/Ven0m0/steelseriesgg-rs, commit 5bf8bef) (MIT; https://github.com/Ven0m0/steelseriesgg-rs)
+steelseries-gg-linux 0.2.1 (git https://github.com/Ven0m0/steelseriesgg-rs, commit 07eab19) (MIT; https://github.com/Ven0m0/steelseriesgg-rs)
 
 MIT License
 
